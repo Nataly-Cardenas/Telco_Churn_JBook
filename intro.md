@@ -27,7 +27,7 @@ EDA, modelado avanzado, modelo original y validación estadística
 
 ::::
 
-**Dashboard desplegado:** [https://telco-churn-dashboard-hom3.onrender.com/](https://telco-churn-dashboard-hom3.onrender.com/)
+**Dashboard desplegado:** [https://dash-telco-churn-ml.onrender.com/#inicio](https://dash-telco-churn-ml.onrender.com/#inicio)
 
 ## Resumen ejecutivo
 

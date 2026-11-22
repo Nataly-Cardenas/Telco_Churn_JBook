@@ -4,7 +4,7 @@ El dashboard pone el proyecto en manos de alguien que no va a leer el libro: exp
 y usa los doce modelos finales para predecir el riesgo de abandono de un cliente. Está construido con Dash y Plotly, se
 publica en Render y su código está en [Dash_Telco_Churn_ML](https://github.com/lauraformore/Dash_Telco_Churn_ML).
 
-- **URL pública:** [https://telco-churn-dashboard-hom3.onrender.com/](https://telco-churn-dashboard-hom3.onrender.com/)
+- **URL pública:** [https://dash-telco-churn-ml.onrender.com/#inicio](https://dash-telco-churn-ml.onrender.com/#inicio)
 - **Repositorio:** [https://github.com/lauraformore/Dash_Telco_Churn_ML](https://github.com/lauraformore/Dash_Telco_Churn_ML)
 - **Ejecución local:** `pip install -r requirements.txt` y `python app.py` (http://localhost:8050)
 
