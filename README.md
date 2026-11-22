@@ -11,7 +11,7 @@ telecomunicaciones, desarrollado en la asignatura Visualización de Datos y Mach
 Contiene los datos, los notebooks, los resultados guardados de todos los experimentos y el Jupyter Book que los presenta.
 
 - **Libro en línea:** <https://nataly-cardenas.github.io/Telco_Churn_JBook/>
-- **Dashboard:** <https://telco-churn-dashboard-hom3.onrender.com/>
+- **Dashboard:** <https://dash-telco-churn-ml.onrender.com/#inicio>
 - **Archivo permanente:** [doi.org/10.5281/zenodo.24268653](https://doi.org/10.5281/zenodo.24268653)
 
 ---

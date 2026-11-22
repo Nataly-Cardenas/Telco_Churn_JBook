@@ -2,7 +2,7 @@ version: 1
 
 project:
   id: telco-churn-entregable
-  github: Nataly-Cardenas/Telco_Churn_Entregable
+  github: Nataly-Cardenas/Telco_Churn_JBook
   title: Telco Customer Churn
   description: Análisis exploratorio, preprocesamiento y modelado avanzado de Telco Customer Churn.
 

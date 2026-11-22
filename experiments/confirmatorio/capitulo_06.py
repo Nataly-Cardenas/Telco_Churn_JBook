@@ -15,7 +15,7 @@ llegamos a esa conclusión y por qué es sólida.
 md(r"""
 ## El protocolo
 
-El diseño quedó fijado en [`experiments/protocolo.md`](https://github.com/Nataly-Cardenas/Telco_Churn_Entregable/blob/main/experiments/protocolo.md)
+El diseño quedó fijado en [`experiments/protocolo.md`](https://github.com/Nataly-Cardenas/Telco_Churn_JBook/blob/main/experiments/protocolo.md)
 con el tag de Git `protocolo-v1` (8 de noviembre de 2026, 16:13), antes de evaluar un solo pliegue externo. Sus puntos
 centrales:
 
@@ -42,6 +42,7 @@ Las desviaciones posteriores al tag están registradas en la sección 12 del pro
 | D5 | El análisis de los cuatro conjuntos se selló con SHA-256 antes de abrir el hold-out | Trazabilidad |
 | D6 | Monitor de solo lectura durante la corrida | Ninguno |
 | D7 | En SHAP, `TotalCharges` vacío pasa a 0 antes de explicar | Ninguno sobre clientes reales |
+| D8 | La sección 6 del protocolo nombra `QuantileTransformer` para los cuantiles normales de las regiones; la implementación usa sus propios puntajes normales por rangos (`_normal_scores`) | Ninguno: es la misma regla y no se recalculó nada; se corrigió la descripción |
 
 El sello de D5 se puede comprobar: las tablas de `experiments/resultados/tablas_pre_holdout/` coinciden con las huellas
 de `sello_pre_holdout.json`, y al sumar las tres pruebas del hold-out ningún p crudo de las otras 220 comparaciones cambió
