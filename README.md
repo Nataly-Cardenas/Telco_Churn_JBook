@@ -1,5 +1,7 @@
 # Predicción de abandono de clientes en Telco Customer Churn
 
+**Español** · [English](https://github.com/Nataly-Cardenas/Telco_Churn_JBook/blob/main/README.en.md)
+
 ![Señal perdida: Telco Customer Churn, edición Jupyter Book](https://raw.githubusercontent.com/Nataly-Cardenas/Nataly-Cardenas/main/assets/proyectos/telco-jupyter-book.svg)
 
 [![Python 3.12](https://img.shields.io/badge/Python-3.12-0601AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
