@@ -18,4 +18,4 @@ parts:
     chapters:
       - file: CODIGO_EXPERIMENTO
       - file: paper
-      - file: README
+      - file: guia_repositorio

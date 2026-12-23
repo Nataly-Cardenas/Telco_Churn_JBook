@@ -19,6 +19,7 @@ exclude_patterns:
   - "_archivo_no_subir/*"
   - ".pytest_cache/*"
   - "EDA.ipynb"
+  - "README.md"
   - "MODEL_CARD.md"
   - "DATA_STATEMENT.md"
   - "PENDIENTES_LAURA.md"
